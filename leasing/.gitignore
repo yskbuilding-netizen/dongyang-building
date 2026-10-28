@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.storage/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+next-env.d.ts
+backups/
+.storage-e2e/
